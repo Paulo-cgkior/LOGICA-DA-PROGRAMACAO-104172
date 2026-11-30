@@ -43,3 +43,4 @@ novo_cliente = Clientes(
 )
 lista_clientes.append(novo_cliente)
 salvar_cliente(lista_clientes)
+ler_dados_cliente()
