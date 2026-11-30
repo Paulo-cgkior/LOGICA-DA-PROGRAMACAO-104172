@@ -5,7 +5,7 @@ os.system("cls")
 @dataclass
 class Clientes:
     nome: str
-    email: int
+    email: str
     telefone: int
     endereco: str
 
