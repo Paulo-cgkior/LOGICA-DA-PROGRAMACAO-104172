@@ -8,6 +8,12 @@
 body {
     font-family:'Arial';
     font-size: 15px;
+
+    background-image: url(https://images7.alphacoders.com/134/thumb-1920-1349999.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 
 h1 {
@@ -16,4 +22,28 @@ h1 {
     text-align: center;
     /* margin: 30px; */
     margin-bottom: 30px;
+}
+
+p {
+    margin: 20px;
+    color: rgb(255, 255, 255);
+    font-family: Gigi;
+}
+
+.paragrafo-1 {
+    color: rgb(0, 0, 0);
+    font-family: Verdana;
+}
+
+a {
+    display: block;
+    color: rgb(116, 15, 15);
+    text-decoration: none;
+    margin: 5px;
+    text-align: center;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
 }
