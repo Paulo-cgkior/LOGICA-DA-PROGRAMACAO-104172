@@ -1,6 +1,8 @@
 # instala um programa
 # pip install flask
 
+# 27 - python-html-css -I- tweenthy_seventh -I-
+
 from flask import Flask, render_template
 
 # CRIA UMA VARIÁVEL "app" COM AS FUNCIONALIDADES DO FLASK
@@ -10,6 +12,10 @@ app = Flask(__name__)
 @app.route("/")
 def home():
     return render_template("index.html")
+
+@app.route("/sobre")
+def home():
+    return render_template("sobre.html")
 
 # FUNÇÃO PARA EXECUTAR O ARQUIVO PYTHON (app.py).
 if __name__ == "__main__":
