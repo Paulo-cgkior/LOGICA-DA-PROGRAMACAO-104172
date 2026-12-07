@@ -14,7 +14,7 @@ def home():
     return render_template("index.html")
 
 @app.route("/sobre")
-def home():
+def sobre():
     return render_template("sobre.html")
 
 # FUNÇÃO PARA EXECUTAR O ARQUIVO PYTHON (app.py).
