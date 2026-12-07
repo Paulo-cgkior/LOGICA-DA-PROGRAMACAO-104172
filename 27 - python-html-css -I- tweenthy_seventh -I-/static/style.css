@@ -1,0 +1,35 @@
+* {
+padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    font-size: 50px;
+    font-family: verdana;
+    color: blue;
+}
+
+p {
+    font-size: 15px;
+    color: rgb(252, 1, 1);
+}
+
+body {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.body-index {
+    background-image: url(img/bg-index.jpg);
+}
+
+.body-servicos {
+    background-image: url(img/bg-servico.jpg);
+}
+
+.body-index {
+    background-image: url(img/bg-sobre.jpg);
+}
